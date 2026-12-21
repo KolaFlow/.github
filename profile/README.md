@@ -13,7 +13,11 @@
 | **更新** | 按 iOS、macOS 或 tvOS 查看 Surge 更新，区分正式版和 Beta。 |
 | **我的** | 找回浏览过的模块，收藏常用项，关注后续版本变化。 |
 
-> **开源计划**　我们正在整理小程序源码，计划在 KolaFlow 组织下独立开源。发布后，这里会提供源码和本地运行指南。
+### 参与开发
+
+[查看前端源码](https://github.com/KolaFlow/miniapp) · [本地运行指南](https://github.com/KolaFlow/miniapp#快速开始) · [反馈前端问题](https://github.com/KolaFlow/miniapp/issues)
+
+前端仓库提供示例模块和模拟接口。无需 Telegram 账号或生产凭据，就能在本地体验会员、非会员、会话过期和服务错误四种状态。
 
 ### 第一次使用 Surge？
 
